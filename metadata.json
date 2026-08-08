@@ -1,0 +1,6 @@
+{
+  "name": "Flow State",
+  "description": "Deep Work & Focus Dashboard with Pomodoro Timer, Habit Tracker, Productivity Analytics, and AI Insights",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
